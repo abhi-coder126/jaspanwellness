@@ -63,10 +63,10 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // Delayed trigger (35 seconds of browsing)
+  // Delayed trigger (10 seconds of browsing)
   setTimeout(() => {
     showExitModal();
-  }, 35000);
+  }, 10000);
 
   // 3. Condition Explorer Tabs (if on page with tabs)
   const conditionTabs = document.querySelectorAll('.condition-tab-btn');

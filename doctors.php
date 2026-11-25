@@ -59,7 +59,7 @@ require_once __DIR__ . '/components/schema-org.php';
       <!-- Photo Col -->
       <div class="lg:col-span-4">
         <div class="relative rounded-xl overflow-hidden aspect-4/5 bg-slate-100 border border-slate-200/80">
-          <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=700&q=80" 
+          <img src="assets/images/doctor.png" 
                alt="Dr. Robert Jaspan, PT, DPT, OCS" 
                class="w-full h-full object-cover object-top">
           <div class="absolute bottom-3 left-3 bg-brand-900/90 text-white text-[11px] font-semibold px-3 py-1 rounded-md">
@@ -143,7 +143,7 @@ require_once __DIR__ . '/components/schema-org.php';
       <!-- Photo Col -->
       <div class="lg:col-span-4">
         <div class="relative rounded-xl overflow-hidden aspect-4/5 bg-slate-100 border border-slate-200/80">
-          <img src="https://images.unsplash.com/photo-1594824813583-05990471b072?auto=format&fit=crop&w=700&q=80" 
+          <img src="assets/images/doctor.png" 
                alt="Dr. Elena Vance, PT, DPT, NCS" 
                class="w-full h-full object-cover object-top">
           <div class="absolute bottom-3 left-3 bg-brand-900/90 text-white text-[11px] font-semibold px-3 py-1 rounded-md">

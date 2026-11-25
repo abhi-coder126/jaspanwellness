@@ -273,7 +273,7 @@ require_once __DIR__ . '/components/schema-org.php';
       <div class="lg:col-span-5">
         <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-xs">
           <div class="relative rounded-xl overflow-hidden aspect-4/5 mb-5 bg-slate-100 border border-slate-200/60">
-            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80" 
+            <img src="assets/images/doctor.png" 
                  alt="Dr. Robert Jaspan, PT, DPT, OCS - Lead Clinical Director" 
                  class="w-full h-full object-cover object-top">
             <div class="absolute bottom-3 left-3 bg-brand-900/95 text-white text-xs font-semibold px-3 py-1.5 rounded-lg shadow-sm">
