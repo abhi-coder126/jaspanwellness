@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * TERMS OF USE
  * Conforms to Brief Section 31
@@ -50,4 +50,6 @@ require_once __DIR__ . '/components/header.php';
 </section>
 
 <?php require_once __DIR__ . '/components/footer.php'; ?>
+
+
 

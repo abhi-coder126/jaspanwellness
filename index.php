@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * HOMEPAGE — JASPAN PHYSICAL THERAPY & REHABILITATION INSTITUTE
  * Master Patient Acquisition & Clinical Authority Hub
@@ -15,7 +15,7 @@ require_once __DIR__ . '/components/schema-org.php';
 <!-- =========================================================================
      1. HERO SECTION: CLEAN, MINIMALISTIC, MODERN HEALTHCARE AESTHETIC
      ========================================================================= -->
-<section class="relative bg-white pt-10 pb-16 lg:pt-16 lg:pb-24 border-b border-slate-100">
+<section id="main-content" class="relative bg-white pt-10 pb-16 lg:pt-16 lg:pb-24 border-b border-slate-100">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
       
@@ -79,8 +79,8 @@ require_once __DIR__ . '/components/schema-org.php';
           
           <!-- Image Frame with Clean Clinical Card -->
           <div class="relative rounded-2xl overflow-hidden shadow-md border border-slate-200/90 aspect-4/3 sm:aspect-4/5 bg-slate-100">
-            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80" 
-                 alt="Licensed Physical Therapist evaluating patient in clinic" 
+            <img src="assets/images/hero-doctor.png" 
+                 alt="Doctor in clinical attire ready to support your wellness and recovery" 
                  class="w-full h-full object-cover object-center">
             
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"></div>
@@ -121,30 +121,42 @@ require_once __DIR__ . '/components/schema-org.php';
 </section>
 
 <!-- =========================================================================
-     2. TRUST METRICS STRIP: CLEAN, SPACIOUS, UNCLUTTERED
+     2. TRUST METRICS STRIP: CLEAN, MODERN, ICON-ENHANCED
      ========================================================================= -->
 <section class="bg-white border-b border-slate-100 py-10 sm:py-14">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-slate-100">
-      
-      <div class="space-y-1">
-        <div class="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-heading text-slate-900">18+ Years</div>
-        <div class="text-xs sm:text-sm text-slate-600 font-medium">Licensed Clinical Leadership</div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+
+      <div class="reveal flex flex-col items-center text-center p-5 sm:p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:border-teal-200 hover:bg-teal-50/40 transition-all">
+        <div class="w-11 h-11 rounded-xl bg-teal-100 text-clinical-teal flex items-center justify-center mb-3 border border-teal-200">
+          <i data-lucide="award" class="w-5 h-5"></i>
+        </div>
+        <div class="text-2xl sm:text-3xl font-extrabold font-heading text-slate-900">18+ Yrs</div>
+        <div class="text-xs sm:text-sm text-slate-500 font-medium mt-1">Licensed Clinical Leadership</div>
       </div>
 
-      <div class="space-y-1 pt-4 md:pt-0">
-        <div class="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-heading text-clinical-teal">1-on-1</div>
-        <div class="text-xs sm:text-sm text-slate-600 font-medium">Dedicated Hands-On Care</div>
+      <div class="reveal reveal-delay-1 flex flex-col items-center text-center p-5 sm:p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:border-teal-200 hover:bg-teal-50/40 transition-all">
+        <div class="w-11 h-11 rounded-xl bg-teal-100 text-clinical-teal flex items-center justify-center mb-3 border border-teal-200">
+          <i data-lucide="user-check" class="w-5 h-5"></i>
+        </div>
+        <div class="text-2xl sm:text-3xl font-extrabold font-heading text-clinical-teal">1-on-1</div>
+        <div class="text-xs sm:text-sm text-slate-500 font-medium mt-1">Dedicated Hands-On Care</div>
       </div>
 
-      <div class="space-y-1 pt-4 md:pt-0">
-        <div class="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-heading text-amber-700">Direct Billing</div>
-        <div class="text-xs sm:text-sm text-slate-600 font-medium">NY No-Fault &amp; Workers' Comp</div>
+      <div class="reveal reveal-delay-2 flex flex-col items-center text-center p-5 sm:p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:border-amber-200 hover:bg-amber-50/40 transition-all">
+        <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-3 border border-amber-200">
+          <i data-lucide="shield-check" class="w-5 h-5"></i>
+        </div>
+        <div class="text-2xl sm:text-3xl font-extrabold font-heading text-amber-700">$0 Out-of-Pocket</div>
+        <div class="text-xs sm:text-sm text-slate-500 font-medium mt-1">NY No-Fault &amp; Workers' Comp</div>
       </div>
 
-      <div class="space-y-1 pt-4 md:pt-0">
-        <div class="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-heading text-brand-900">Modern Gym</div>
-        <div class="text-xs sm:text-sm text-slate-600 font-medium">Dedicated Recovery Facility</div>
+      <div class="reveal reveal-delay-3 flex flex-col items-center text-center p-5 sm:p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:border-blue-200 hover:bg-blue-50/40 transition-all">
+        <div class="w-11 h-11 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center mb-3 border border-blue-200">
+          <i data-lucide="building-2" class="w-5 h-5"></i>
+        </div>
+        <div class="text-2xl sm:text-3xl font-extrabold font-heading text-brand-900">Modern Gym</div>
+        <div class="text-xs sm:text-sm text-slate-500 font-medium mt-1">Dedicated Recovery Facility</div>
       </div>
 
     </div>
@@ -442,6 +454,51 @@ require_once __DIR__ . '/components/schema-org.php';
       </a>
     </div>
 
+  </div>
+</section>
+
+<!-- =========================================================================
+     5B. WELLNESS & PREVENTIVE CARE: NEW CLINICAL PATHWAY
+     ========================================================================= -->
+<section class="py-16 sm:py-20 bg-white border-b border-slate-100" id="wellness">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-5 space-y-4">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider text-purple-900 bg-purple-50 border border-purple-200">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5 text-purple-600"></i> Wellness &amp; Prevention
+        </span>
+        <h2 class="section-title text-slate-900">Care That Supports Your Whole Health</h2>
+        <p class="section-subtitle">
+          Alongside rehabilitation, our wellness pathway helps eligible patients build energy, mobility and long-term health through clinician-guided plans tailored to their goals and medical history.
+        </p>
+        <a href="services.php#wellness" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-brand-900 text-white text-sm font-bold hover:bg-slate-800 transition-colors">
+          Explore Wellness Services <i data-lucide="arrow-right" class="w-4 h-4 text-teal-400"></i>
+        </a>
+      </div>
+      <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="p-5 rounded-2xl bg-purple-50/70 border border-purple-100">
+          <i data-lucide="droplets" class="w-6 h-6 text-purple-700 mb-3"></i>
+          <h3 class="font-bold text-slate-900">Wellness IV Support</h3>
+          <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">In-office hydration and nutrient support when clinically appropriate and prescribed after assessment.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-emerald-50/70 border border-emerald-100">
+          <i data-lucide="scale" class="w-6 h-6 text-emerald-700 mb-3"></i>
+          <h3 class="font-bold text-slate-900">Medical Weight Management</h3>
+          <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Personalized nutrition, activity and medication options with ongoing clinical follow-up.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-amber-50/70 border border-amber-100">
+          <i data-lucide="heart-pulse" class="w-6 h-6 text-amber-700 mb-3"></i>
+          <h3 class="font-bold text-slate-900">Preventive Wellness Visits</h3>
+          <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Health reviews, screening conversations and practical recommendations for everyday wellbeing.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-sky-50/70 border border-sky-100">
+          <i data-lucide="scan-face" class="w-6 h-6 text-sky-700 mb-3"></i>
+          <h3 class="font-bold text-slate-900">Aesthetic &amp; Regenerative Options</h3>
+          <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Consultations for select clinician-led treatments, including injectables and PRP-based options where appropriate.</p>
+        </div>
+      </div>
+    </div>
+    <p class="mt-8 text-xs text-slate-500 max-w-3xl">All wellness, medication, injection and regenerative services require an individual medical consultation. Availability, suitability and outcomes vary by patient.</p>
   </div>
 </section>
 
@@ -749,3 +806,6 @@ require_once __DIR__ . '/components/schema-org.php';
 </section>
 
 <?php require_once __DIR__ . '/components/footer.php'; ?>
+
+
+

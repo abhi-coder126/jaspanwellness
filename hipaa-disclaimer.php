@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * HIPAA & MEDICAL COMMUNICATIONS NOTICE
  * Conforms to Brief Section 2 & 31
@@ -60,4 +60,6 @@ require_once __DIR__ . '/components/header.php';
 </section>
 
 <?php require_once __DIR__ . '/components/footer.php'; ?>
+
+
 

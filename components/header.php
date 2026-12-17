@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * Header Component: Navigation, Emergency Alert Strip, & Clinic Branding
  * Redesigned for Maximum Luxury Healthcare Aesthetic & Spacious UI
@@ -13,14 +13,14 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title><?= isset($pageTitle) ? e($pageTitle) . ' | ' . e(CLINIC_CONFIG['clinic_name']) : e(CLINIC_CONFIG['clinic_name']) . ' | Physical Therapy & Rehabilitation' ?></title>
-  <meta name="description" content="<?= isset($pageDescription) ? e($pageDescription) : 'Premier Physical Therapy and Rehabilitation Clinic in New York. Specialized No-Fault auto accident, Workers’ Compensation, and post-surgical recovery.' ?>">
+  <meta name="description" content="<?= isset($pageDescription) ? e($pageDescription) : 'Premier Physical Therapy and Rehabilitation Clinic in New York. Specialized No-Fault auto accident, Workersâ€™ Compensation, and post-surgical recovery.' ?>">
   <meta name="keywords" content="<?= isset($pageKeywords) ? e($pageKeywords) : 'physical therapy, rehabilitation center, no-fault auto accident physical therapy, workers compensation rehab, physical therapist New York, post-surgical recovery' ?>">
   
   <!-- Open Graph / Meta -->
   <meta property="og:title" content="<?= isset($pageTitle) ? e($pageTitle) : e(CLINIC_CONFIG['clinic_name']) ?>">
-  <meta property="og:description" content="<?= isset($pageDescription) ? e($pageDescription) : 'Premier Physical Therapy & Rehabilitation Clinic. Dedicated No-Fault and Workers’ Compensation patient acquisition & clinical recovery care.' ?>">
+  <meta property="og:description" content="<?= isset($pageDescription) ? e($pageDescription) : 'Premier Physical Therapy & Rehabilitation Clinic. Dedicated No-Fault and Workersâ€™ Compensation patient acquisition & clinical recovery care.' ?>">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:image" content="assets/images/hero-doctor.png">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/images/logo.png">
@@ -74,6 +74,7 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
   <?php if (isset($extraHead)) echo $extraHead; ?>
 </head>
 <body class="bg-white text-slate-800 antialiased selection:bg-teal-600 selection:text-white flex flex-col min-h-screen">
+  <a href="#main-content" class="skip-to-content">Skip to main content</a>
 
   <!-- 1. SLIM, ELEGANT CLINICAL NOTICE STRIP -->
   <aside class="bg-slate-900 text-slate-300 text-xs sm:text-sm py-2 px-4 border-b border-slate-800 no-print" aria-label="Medical safety notice">
@@ -92,7 +93,7 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
       <div class="flex items-center gap-4 text-slate-300 shrink-0">
         <div class="hidden md:flex items-center gap-2">
           <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 live-pulse"></span>
-          <span class="font-medium">Intake Desk Open • Mon-Sat</span>
+          <span class="font-medium">Intake Desk Open â€¢ Mon-Sat</span>
         </div>
         <div class="h-3.5 w-px bg-slate-700 hidden md:block"></div>
         <a href="tel:<?= e(CLINIC_CONFIG['phone_raw']) ?>" class="hover:text-white font-bold flex items-center gap-1.5 text-white">
@@ -162,6 +163,10 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
               <a href="patient-journey.php" class="block p-3 rounded-xl hover:bg-slate-50 transition-colors">
                 <div class="font-bold text-sm text-slate-900">The Patient Journey</div>
                 <div class="text-xs text-slate-500 mt-0.5">8-step roadmap to full recovery</div>
+              </a>
+              <a href="services.php#wellness" class="block p-3 rounded-xl hover:bg-purple-50 transition-colors">
+                <div class="font-bold text-sm text-purple-900">Wellness &amp; Preventive Care</div>
+                <div class="text-xs text-slate-500 mt-0.5">Medical wellness, weight management &amp; consultations</div>
               </a>
             </div>
           </div>
@@ -247,6 +252,7 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
         <a href="rehab-center.php" class="px-3 py-2 rounded-xl hover:bg-slate-100">Rehabilitation Center Tour</a>
         <a href="conditions.php" class="px-3 py-2 rounded-xl hover:bg-slate-100">Conditions We Treat</a>
         <a href="patient-journey.php" class="px-3 py-2 rounded-xl hover:bg-slate-100">The Patient Journey</a>
+        <a href="services.php#wellness" class="px-3 py-2 rounded-xl bg-purple-50 text-purple-900 font-bold border border-purple-200">Wellness &amp; Preventive Care</a>
         <a href="faqs.php" class="px-3 py-2 rounded-xl hover:bg-slate-100">FAQs</a>
         <a href="contact.php" class="px-3 py-2 rounded-xl hover:bg-slate-100">Contact &amp; Location</a>
 
@@ -264,3 +270,6 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
       </div>
     </div>
   </header>
+
+
+

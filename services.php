@@ -1,18 +1,18 @@
-<?php
+﻿<?php
 /**
  * PHYSICAL THERAPY & CLINICAL SERVICES ARCHITECTURE
  * Conforms to Brief Section 9 (Service Page Architecture & Modalities)
  */
 
 $pageTitle = 'Physical Therapy & Rehabilitation Services | Jaspan Clinic';
-$pageDescription = 'Explore our clinical services: outpatient physical therapy, comprehensive rehabilitation, post-surgical recovery, spinal care, and modalities in New York.';
+$pageDescription = 'Explore physical therapy, rehabilitation, post-surgical recovery, preventive wellness, medical weight management and clinician-led wellness consultations in New York.';
 require_once __DIR__ . '/config.php';
 require_once __DIR__ . '/components/header.php';
 require_once __DIR__ . '/components/schema-org.php';
 ?>
 
 <!-- HERO SECTION: SERVICES -->
-<section class="bg-brand-900 text-white py-12 lg:py-16 border-b border-slate-800">
+<section id="main-content" class="bg-brand-900 text-white py-12 lg:py-16 border-b border-slate-800">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="max-w-3xl space-y-4">
       
@@ -194,6 +194,25 @@ require_once __DIR__ . '/components/schema-org.php';
       </div>
     </div>
 
+    <!-- SERVICE 4: WELLNESS & PREVENTIVE CARE -->
+    <div id="wellness" class="scroll-mt-28 p-6 sm:p-8 rounded-2xl bg-white border border-purple-200 shadow-xs">
+      <div class="max-w-3xl space-y-4">
+        <div class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full text-xs font-bold bg-purple-50 text-purple-800 border border-purple-200">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Wellness &amp; Preventive Care
+        </div>
+        <h2 class="text-xl sm:text-2xl font-bold font-heading text-slate-900">Personalized Medical Wellness Programs</h2>
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">Our wellness services complement physical recovery with practical, clinician-guided support for preventive health, energy, body composition and confidence.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+          <div class="p-4 rounded-xl bg-purple-50/70"><strong class="text-slate-900">Wellness IV support.</strong><span class="block text-slate-600 mt-1">Hydration and nutrient support following a clinical review.</span></div>
+          <div class="p-4 rounded-xl bg-emerald-50/70"><strong class="text-slate-900">Medical weight management.</strong><span class="block text-slate-600 mt-1">Individual plans that may include nutrition, movement and prescription options.</span></div>
+          <div class="p-4 rounded-xl bg-amber-50/70"><strong class="text-slate-900">Preventive health visits.</strong><span class="block text-slate-600 mt-1">Screening discussions, lifestyle planning and health-marker reviews.</span></div>
+          <div class="p-4 rounded-xl bg-sky-50/70"><strong class="text-slate-900">Aesthetic and regenerative consultations.</strong><span class="block text-slate-600 mt-1">Clinician-led assessment for select injectables, PRP and related options.</span></div>
+        </div>
+        <p class="text-xs text-slate-500">Services are offered only when medically appropriate. A consultation is required before any medication, injection or IV treatment.</p>
+        <a href="book-evaluation.php" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-purple-700 hover:bg-purple-800 text-white font-bold text-xs transition-colors">Request a Wellness Consultation</a>
+      </div>
+    </div>
+
     <!-- MODALITIES & TECHNOLOGY SUMMARY -->
     <div class="p-6 sm:p-8 rounded-2xl bg-brand-900 text-white space-y-6 border border-slate-800 shadow-md">
       <div class="text-center max-w-2xl mx-auto space-y-1.5">
@@ -233,4 +252,5 @@ require_once __DIR__ . '/components/schema-org.php';
 </section>
 
 <?php require_once __DIR__ . '/components/footer.php'; ?>
+
 

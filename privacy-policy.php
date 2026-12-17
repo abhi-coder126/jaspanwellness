@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * PRIVACY POLICY & DATA HANDLING
  * Conforms to Brief Section 31
@@ -79,4 +79,6 @@ require_once __DIR__ . '/components/header.php';
 </section>
 
 <?php require_once __DIR__ . '/components/footer.php'; ?>
+
+
 

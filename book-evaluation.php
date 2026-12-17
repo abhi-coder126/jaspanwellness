@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * BOOK AN EVALUATION — PRIMARY PATIENT ACQUISITION WIZARD
  * Conforms to Brief Section 6, 18, 28, 29
@@ -12,7 +12,7 @@ require_once __DIR__ . '/components/schema-org.php';
 ?>
 
 <!-- HERO SECTION: BOOKING -->
-<section class="bg-brand-900 relative text-white py-12 lg:py-16 border-b border-slate-800 overflow-hidden">
+<section id="main-content" class="bg-brand-900 relative text-white py-12 lg:py-16 border-b border-slate-800 overflow-hidden">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
     <div class="max-w-2xl mx-auto space-y-4">
       
@@ -357,4 +357,5 @@ require_once __DIR__ . '/components/schema-org.php';
 <script src="assets/js/triage-form.js"></script>
 
 <?php require_once __DIR__ . '/components/footer.php'; ?>
+
 

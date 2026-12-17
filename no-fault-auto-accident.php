@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * NO-FAULT / AUTO ACCIDENT REHABILITATION LANDING PAGE
  * Dedicated Case-Intent Patient Acquisition Page (Brief Section 10)
@@ -12,7 +12,7 @@ require_once __DIR__ . '/components/schema-org.php';
 ?>
 
 <!-- HERO SECTION: NO-FAULT SPECIALIZATION -->
-<section class="bg-brand-900 text-white py-12 lg:py-16 border-b border-slate-800">
+<section id="main-content" class="bg-brand-900 text-white py-12 lg:py-16 border-b border-slate-800">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="max-w-3xl space-y-4">
       
@@ -323,4 +323,5 @@ require_once __DIR__ . '/components/schema-org.php';
 </section>
 
 <?php require_once __DIR__ . '/components/footer.php'; ?>
+
 
