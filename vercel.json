@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/vercel-frontend/$1" }
+  ]
+}
