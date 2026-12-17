@@ -1,12 +1,13 @@
-<?php
+﻿<?php
 /**
  * JASPAN PHYSICAL THERAPY & REHABILITATION INSTITUTE
  * Master Configuration & Application Core
  * Version 1.0 • Client Specification & Patient Acquisition Engine
  */
 
+ob_start();
 if (session_status() === PHP_SESSION_NONE) {
-    session_start();
+    @session_start();
 }
 
 // Global Site Defaults (Client can edit these or update them via Admin Portal)
@@ -73,4 +74,5 @@ function getWhatsAppUrl($intent = 'general', $extraText = '') {
 function e($str) {
     return htmlspecialchars((string)$str, ENT_QUOTES, 'UTF-8');
 }
+
 
